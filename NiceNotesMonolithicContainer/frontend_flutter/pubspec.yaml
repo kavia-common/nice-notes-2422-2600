@@ -1,0 +1,12 @@
+name: nice_notes_flutter
+description: Flutter frontend for Nice Notes Monolithic App
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.4
+
+flutter:
+  uses-material-design: true
